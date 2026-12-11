@@ -1,5 +1,5 @@
 // Офлайн-кэш приложения. Файл пересобирается вместе с приложением.
-const CACHE = "praktika-audit-2026.1";
+const CACHE = "praktika-audit-2026.2-b15d4bd5";
 const FILES = ["./", "./index.html", "./manifest.webmanifest",
                "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 
